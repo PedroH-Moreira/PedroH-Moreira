@@ -46,7 +46,7 @@ B.Sc. in Computer Science, Federal University of Lavras (UFLA), expected end of 
  
 ### Languages
 - Portuguese (Native)
-- English (Intermediate)
+- English (Advanced)
 - Spanish, French (Beginner)
  
 📫 pedromoreiracg@gmail.com · [LinkedIn](https://linkedin.com/in/pedro-henrique-334984263)
